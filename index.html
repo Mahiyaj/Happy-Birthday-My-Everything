@@ -130,212 +130,234 @@
                     </div>
                 </div>
 
-
-
-                <!-- Mini-Games Hub Section -->
-                <section id="games" class="section">
-                    <div class="section-header">
-                        <h2 class="section-title">Play For Me!</h2>
-                        <p class="section-subtitle">Complete these sweet, cute little games to unlock your special gifts
-                            🎮</p>
-                    </div>
-
-                    <!-- Games Tabs / Nav -->
-                    <div class="games-tabs">
-                        <button class="tab-btn active" data-game="game-nametap">Name Tap Puzzle</button>
-                        <button class="tab-btn" data-game="game-memory">Soulmate Cards</button>
-                        <button class="tab-btn" data-game="game-quiz">Love Trivia</button>
-                    </div>
-
-                    <!-- Game Containers -->
-                    <div class="games-wrapper">
-
-                        <!-- Game 1: Name Connection Letter Tap Puzzle -->
-                        <div id="game-nametap" class="game-container active glass-card">
-                            <div class="game-intro">
-                                <h3>💖 The Name Connection Game 💖</h3>
-                                <p>Letters from our names are floating below! Tap the letters in sequence to spell out
-                                    <strong>UMANDA</strong> and <strong>MIHIRANGA</strong> to light up the Soulmate
-                                    Heart!
-                                </p>
-                                <div class="spell-tracks">
-                                    <div class="spell-track">
-                                        <span class="track-label">Boyfriend:</span>
-                                        <div class="track-slots" id="mihiranga-track">
-                                            <!-- Dynamic Letter Slots -->
-                                        </div>
-                                    </div>
-                                    <div class="spell-track">
-                                        <span class="track-label">Girlfriend:</span>
-                                        <div class="track-slots" id="umanda-track">
-                                            <!-- Dynamic Letter Slots -->
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Floating Bubble Area -->
-                            <div class="bubble-area" id="bubbleArea">
-                                <!-- Instantiated dynamically in script.js -->
-                            </div>
-
-                            <div class="game-controls">
-                                <button class="game-btn" id="resetNameGame">Restart Game</button>
-                            </div>
+                <!-- Polaroid 2 -->
+                <div class="polaroid-card">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-img-wrapper">
+                            <img src="images/image.jpeg" alt="Sweet Moment 2" class="polaroid-img">
                         </div>
-
-                        <!-- Game 2: Soulmate Memory Card Match -->
-                        <div id="game-memory" class="game-container glass-card">
-                            <div class="game-intro">
-                                <h3>🔮 Soulmate Memory Match 🔮</h3>
-                                <p>Flip and match the lavender cards. Reveal the matching pairs representing our love
-                                    elements.
-                                    Find all pairs to unlock a magical reward!</p>
-                                <div class="game-score">
-                                    <span>Moves: <strong id="memoryMoves">0</strong></span>
-                                    <span>Matches: <strong id="memoryMatches">0</strong>/6</span>
-                                </div>
-                            </div>
-
-                            <div class="memory-grid" id="memoryGrid">
-                                <!-- Cards generated via script.js -->
-                            </div>
-
-                            <div class="game-controls">
-                                <button class="game-btn" id="resetMemoryGame">Reset Board</button>
-                            </div>
-                        </div>
-
-                        <!-- Game 3: Love Quiz -->
-                        <div id="game-quiz" class="game-container glass-card">
-                            <div class="game-intro">
-                                <h3>💘 How Well Do You Know Mihiranga? 💘</h3>
-                                <p>Answer these cute relationship trivia questions to prove your ultimate love level!
-                                </p>
-                            </div>
-
-                            <div class="quiz-box" id="quizBox">
-                                <div class="quiz-progress-bar">
-                                    <div class="progress" id="quizProgress"></div>
-                                </div>
-                                <div class="question-container">
-                                    <h4 id="questionText">Question Placeholder</h4>
-                                    <div class="options-list" id="optionsList">
-                                        <!-- Dynamic Options Buttons -->
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="quiz-result hidden" id="quizResult">
-                                <h4>Quiz Complete! 🎉</h4>
-                                <p class="score-display">Your Love Score: <span id="quizScore">0</span>%</p>
-                                <p class="result-message" id="resultMessage">You are truly Mihiranga's soulmate!</p>
-                                <button class="game-btn" id="restartQuiz">Try Again</button>
-                            </div>
-                        </div>
-
+                        <div class="polaroid-caption">Your beautiful, radiant smile 🌸</div>
                     </div>
-                </section>
+                </div>
 
-                <!-- Gift Box Unwrapper Section -->
-                <section id="gifts" class="section">
-                    <div class="section-header">
-                        <h2 class="section-title">Your Birthday Surprises</h2>
-                        <p class="section-subtitle">Unlock your personalized digital gifts. Tap on each glowing box! 🎁
+                <!-- Polaroid 3 -->
+                <div class="polaroid-card">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-img-wrapper">
+                            <img src="images/image.jpeg" alt="Sweet Moment 3" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">Every second with you is a gift 🎁</div>
+                    </div>
+                </div>
+
+                <!-- Polaroid 4 -->
+                <div class="polaroid-card">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-img-wrapper">
+                            <img src="images/image.jpeg" alt="Sweet Moment 4" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">To many more years together! 🥂</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mini-Games Hub Section -->
+        <section id="games" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Play For Me!</h2>
+                <p class="section-subtitle">Complete these sweet, cute little games to unlock your special gifts 🎮</p>
+            </div>
+
+            <!-- Games Tabs / Nav -->
+            <div class="games-tabs">
+                <button class="tab-btn active" data-game="game-nametap">Name Tap Puzzle</button>
+                <button class="tab-btn" data-game="game-memory">Soulmate Cards</button>
+                <button class="tab-btn" data-game="game-quiz">Love Trivia</button>
+            </div>
+
+            <!-- Game Containers -->
+            <div class="games-wrapper">
+
+                <!-- Game 1: Name Connection Letter Tap Puzzle -->
+                <div id="game-nametap" class="game-container active glass-card">
+                    <div class="game-intro">
+                        <h3>💖 The Name Connection Game 💖</h3>
+                        <p>Letters from our names are floating below! Tap the letters in sequence to spell out
+                            <strong>UMANDA</strong> and <strong>MIHIRANGA</strong> to light up the Soulmate Heart!
                         </p>
-                    </div>
-
-                    <!-- Unlock Gate Warning -->
-                    <div class="unlock-gate glass-card" id="lockGate">
-                        <div class="gate-content">
-                            <span class="gate-icon">🔒</span>
-                            <h3>Locked with Love</h3>
-                            <p>Complete at least two mini-games above to unlock your birthday surprise boxes!</p>
-                            <div class="gate-progress">
-                                <span class="badge" id="badgeGame1">Name Tap: ❌</span>
-                                <span class="badge" id="badgeGame2">Memory Match: ❌</span>
-                                <span class="badge" id="badgeGame3">Love Quiz: ❌</span>
-                            </div>
-                            <button class="game-btn" id="bypassGate">Mihiranga Bypass (Demo Code) 😉</button>
-                        </div>
-                    </div>
-
-                    <!-- Gifts Display (Initially Blurs or Hides) -->
-                    <div class="gifts-grid locked" id="giftsGrid">
-
-                        <!-- Gift Box 1 -->
-                        <div class="gift-card" data-gift="1">
-                            <div class="gift-box-wrapper">
-                                <div class="gift-box-container">
-                                    <div class="box-lid"></div>
-                                    <div class="box-body"></div>
-                                    <div class="box-bow"></div>
+                        <div class="spell-tracks">
+                            <div class="spell-track">
+                                <span class="track-label">Boyfriend:</span>
+                                <div class="track-slots" id="mihiranga-track">
+                                    <!-- Dynamic Letter Slots -->
                                 </div>
                             </div>
-                            <h3 class="gift-name">Box 1: Love Coupon</h3>
-
-                            <!-- Modal/Reveal content (hidden initially) -->
-                            <div class="gift-reveal-content glass-card">
-                                <span class="reveal-icon">🎟️</span>
-                                <h3>Romantic Hugs Coupon</h3>
-                                <p class="coupon-code">CODE: UMANDA-HUGS-1000</p>
-                                <p class="coupon-desc">This coupon entitles the bearer (Umanda) to 1000 premium hugs,
-                                    500 warm
-                                    cuddles, and infinite kisses from Mihiranga! Non-expiry, redeemable anytime.</p>
-                                <button class="close-reveal-btn">Cute! Close ❤️</button>
-                            </div>
-                        </div>
-
-                        <!-- Gift Box 2 -->
-                        <div class="gift-card" data-gift="2">
-                            <div class="gift-box-wrapper">
-                                <div class="gift-box-container">
-                                    <div class="box-lid"></div>
-                                    <div class="box-body"></div>
-                                    <div class="box-bow"></div>
+                            <div class="spell-track">
+                                <span class="track-label">Girlfriend:</span>
+                                <div class="track-slots" id="umanda-track">
+                                    <!-- Dynamic Letter Slots -->
                                 </div>
                             </div>
-                            <h3 class="gift-name">Box 2: Love Scroll</h3>
-
-                            <div class="gift-reveal-content glass-card">
-                                <span class="reveal-icon">📜</span>
-                                <h3>Why I Love You...</h3>
-                                <ul class="reasons-list">
-                                    <li>💜 The magical way your eyes light up when you laugh.</li>
-                                    <li>💜 Your beautiful, kind, and incredibly pure heart.</li>
-                                    <li>💜 How you always make me feel like the luckiest boyfriend.</li>
-                                    <li>💜 The way your hand fits perfectly in mine.</li>
-                                    <li>💜 Your gentle support and belief in me, always.</li>
-                                </ul>
-                                <button class="close-reveal-btn">Sweet! Close ❤️</button>
-                            </div>
                         </div>
-
-                        <!-- Gift Box 3 -->
-                        <div class="gift-card" data-gift="3">
-                            <div class="gift-box-wrapper">
-                                <div class="gift-box-container">
-                                    <div class="box-lid"></div>
-                                    <div class="box-body"></div>
-                                    <div class="box-bow"></div>
-                                </div>
-                            </div>
-                            <h3 class="gift-name">Box 3: The Grand Celebration</h3>
-
-                            <div class="gift-reveal-content glass-card">
-                                <span class="reveal-icon">💖</span>
-                                <h3>Happy Birthday, Sweetheart!</h3>
-                                <p>You have unlocked the Ultimate Celebration! Tap the button below to blast infinite
-                                    fireworks
-                                    and celebrate!</p>
-                                <button class="celebration-trigger-btn" id="fireworksTrigger">Launch Fireworks!
-                                    🎆</button>
-                                <button class="close-reveal-btn" style="margin-top: 10px;">Close ❤️</button>
-                            </div>
-                        </div>
-
                     </div>
-                </section>
+
+                    <!-- Floating Bubble Area -->
+                    <div class="bubble-area" id="bubbleArea">
+                        <!-- Instantiated dynamically in script.js -->
+                    </div>
+
+                    <div class="game-controls">
+                        <button class="game-btn" id="resetNameGame">Restart Game</button>
+                    </div>
+                </div>
+
+                <!-- Game 2: Soulmate Memory Card Match -->
+                <div id="game-memory" class="game-container glass-card">
+                    <div class="game-intro">
+                        <h3>🔮 Soulmate Memory Match 🔮</h3>
+                        <p>Flip and match the lavender cards. Reveal the matching pairs representing our love elements.
+                            Find all pairs to unlock a magical reward!</p>
+                        <div class="game-score">
+                            <span>Moves: <strong id="memoryMoves">0</strong></span>
+                            <span>Matches: <strong id="memoryMatches">0</strong>/6</span>
+                        </div>
+                    </div>
+
+                    <div class="memory-grid" id="memoryGrid">
+                        <!-- Cards generated via script.js -->
+                    </div>
+
+                    <div class="game-controls">
+                        <button class="game-btn" id="resetMemoryGame">Reset Board</button>
+                    </div>
+                </div>
+
+                <!-- Game 3: Love Quiz -->
+                <div id="game-quiz" class="game-container glass-card">
+                    <div class="game-intro">
+                        <h3>💘 How Well Do You Know Mihiranga? 💘</h3>
+                        <p>Answer these cute relationship trivia questions to prove your ultimate love level!</p>
+                    </div>
+
+                    <div class="quiz-box" id="quizBox">
+                        <div class="quiz-progress-bar">
+                            <div class="progress" id="quizProgress"></div>
+                        </div>
+                        <div class="question-container">
+                            <h4 id="questionText">Question Placeholder</h4>
+                            <div class="options-list" id="optionsList">
+                                <!-- Dynamic Options Buttons -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-result hidden" id="quizResult">
+                        <h4>Quiz Complete! 🎉</h4>
+                        <p class="score-display">Your Love Score: <span id="quizScore">0</span>%</p>
+                        <p class="result-message" id="resultMessage">You are truly Mihiranga's soulmate!</p>
+                        <button class="game-btn" id="restartQuiz">Try Again</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Gift Box Unwrapper Section -->
+        <section id="gifts" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Your Birthday Surprises</h2>
+                <p class="section-subtitle">Unlock your personalized digital gifts. Tap on each glowing box! 🎁</p>
+            </div>
+
+            <!-- Unlock Gate Warning -->
+            <div class="unlock-gate glass-card" id="lockGate">
+                <div class="gate-content">
+                    <span class="gate-icon">🔒</span>
+                    <h3>Locked with Love</h3>
+                    <p>Complete at least two mini-games above to unlock your birthday surprise boxes!</p>
+                    <div class="gate-progress">
+                        <span class="badge" id="badgeGame1">Name Tap: ❌</span>
+                        <span class="badge" id="badgeGame2">Memory Match: ❌</span>
+                        <span class="badge" id="badgeGame3">Love Quiz: ❌</span>
+                    </div>
+                    <button class="game-btn" id="bypassGate">Mihiranga Bypass (Demo Code) 😉</button>
+                </div>
+            </div>
+
+            <!-- Gifts Display (Initially Blurs or Hides) -->
+            <div class="gifts-grid locked" id="giftsGrid">
+
+                <!-- Gift Box 1 -->
+                <div class="gift-card" data-gift="1">
+                    <div class="gift-box-wrapper">
+                        <div class="gift-box-container">
+                            <div class="box-lid"></div>
+                            <div class="box-body"></div>
+                            <div class="box-bow"></div>
+                        </div>
+                    </div>
+                    <h3 class="gift-name">Box 1: Love Coupon</h3>
+
+                    <!-- Modal/Reveal content (hidden initially) -->
+                    <div class="gift-reveal-content glass-card">
+                        <span class="reveal-icon">🎟️</span>
+                        <h3>Romantic Hugs Coupon</h3>
+                        <p class="coupon-code">CODE: UMANDA-HUGS-1000</p>
+                        <p class="coupon-desc">This coupon entitles the bearer (Umanda) to 1000 premium hugs, 500 warm
+                            cuddles, and infinite kisses from Mihiranga! Non-expiry, redeemable anytime.</p>
+                        <button class="close-reveal-btn">Cute! Close ❤️</button>
+                    </div>
+                </div>
+
+                <!-- Gift Box 2 -->
+                <div class="gift-card" data-gift="2">
+                    <div class="gift-box-wrapper">
+                        <div class="gift-box-container">
+                            <div class="box-lid"></div>
+                            <div class="box-body"></div>
+                            <div class="box-bow"></div>
+                        </div>
+                    </div>
+                    <h3 class="gift-name">Box 2: Love Scroll</h3>
+
+                    <div class="gift-reveal-content glass-card">
+                        <span class="reveal-icon">📜</span>
+                        <h3>Why I Love You...</h3>
+                        <ul class="reasons-list">
+                            <li>💜 The magical way your eyes light up when you laugh.</li>
+                            <li>💜 Your beautiful, kind, and incredibly pure heart.</li>
+                            <li>💜 How you always make me feel like the luckiest boyfriend.</li>
+                            <li>💜 The way your hand fits perfectly in mine.</li>
+                            <li>💜 Your gentle support and belief in me, always.</li>
+                        </ul>
+                        <button class="close-reveal-btn">Sweet! Close ❤️</button>
+                    </div>
+                </div>
+
+                <!-- Gift Box 3 -->
+                <div class="gift-card" data-gift="3">
+                    <div class="gift-box-wrapper">
+                        <div class="gift-box-container">
+                            <div class="box-lid"></div>
+                            <div class="box-body"></div>
+                            <div class="box-bow"></div>
+                        </div>
+                    </div>
+                    <h3 class="gift-name">Box 3: The Grand Celebration</h3>
+
+                    <div class="gift-reveal-content glass-card">
+                        <span class="reveal-icon">💖</span>
+                        <h3>Happy Birthday, Sweetheart!</h3>
+                        <p>You have unlocked the Ultimate Celebration! Tap the button below to blast infinite fireworks
+                            and celebrate!</p>
+                        <button class="celebration-trigger-btn" id="fireworksTrigger">Launch Fireworks! 🎆</button>
+                        <button class="close-reveal-btn" style="margin-top: 10px;">Close ❤️</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
 
     </main>
 
