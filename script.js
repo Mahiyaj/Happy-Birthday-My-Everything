@@ -451,17 +451,14 @@ function initNameTapGame() {
 
             function bounceMove() {
                 if (!bubble.parentNode) return;
-                const liveRect = bubbleArea.getBoundingClientRect();
-                const liveW = liveRect.width  || areaW;
-                const liveH = liveRect.height || areaH;
 
                 let curLeft = parseFloat(bubble.style.left);
                 let curTop  = parseFloat(bubble.style.top);
 
                 if (curLeft <= 0)             { curLeft = 0;            dx = Math.abs(dx); }
-                if (curLeft >= liveW - size)  { curLeft = liveW - size; dx = -Math.abs(dx); }
+                if (curLeft >= areaW - size)  { curLeft = areaW - size; dx = -Math.abs(dx); }
                 if (curTop  <= 0)             { curTop  = 0;            dy = Math.abs(dy); }
-                if (curTop  >= liveH - size)  { curTop  = liveH - size; dy = -Math.abs(dy); }
+                if (curTop  >= areaH - size)  { curTop  = areaH - size; dy = -Math.abs(dy); }
 
                 bubble.style.left = `${curLeft + dx}px`;
                 bubble.style.top  = `${curTop  + dy}px`;
